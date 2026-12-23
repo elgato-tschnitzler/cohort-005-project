@@ -5,6 +5,10 @@ Do these checks in this order before you report a change to `app/` as complete:
 1. `npm run typecheck`
 2. `npm run test`
 
+## Domain language
+
+Use the terms in `GLOSSARY.md` for on-screen text, emails, error messages and code names. Do not use the words it lists under _Avoid_.
+
 ## When something breaks
 
 | Symptom                                         | Cause                                                                                                  |
